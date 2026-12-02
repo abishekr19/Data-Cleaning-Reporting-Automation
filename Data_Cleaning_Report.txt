@@ -1,0 +1,34 @@
+
+========================================
+       DATA CLEANING REPORT
+========================================
+
+Total Records       : 10
+Total Columns       : 6
+Missing Values      : 0
+Duplicate Records   : 0
+Invalid Age Records : 0
+
+CUSTOMER ANALYSIS
+----------------------------------------
+Average Customer Age: 29.30
+Average Purchase    : 3013.64
+Highest Purchase    : 4500.00
+Lowest Purchase     : 1500.00
+
+CITY DISTRIBUTION
+----------------------------------------
+City
+Chennai       4
+Coimbatore    3
+Madurai       3
+
+GENDER DISTRIBUTION
+----------------------------------------
+Gender
+Male      5
+Female    5
+
+========================================
+          REPORT GENERATED
+========================================

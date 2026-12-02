@@ -1,0 +1,11 @@
+Customer_ID,Name,Age,Gender,City,Purchase_Amount
+101,Arun,25.0,Male,Chennai,2500.0
+102,Bala,30.0,Female,Coimbatore,3000.0
+103,Charan,30.0,Male,Chennai,1500.0
+104,Divya,28.0,Female,Madurai,3136.3636363636365
+105,Ezhil,35.0,Male,Coimbatore,4500.0
+106,Farhan,30.0,Male,Chennai,2000.0
+107,Gokul,24.0,Female,Madurai,3500.0
+108,Hari,29.0,Male,Chennai,2800.0
+109,Isha,30.0,Female,Coimbatore,4000.0
+110,Jaya,32.0,Female,Madurai,3200.0
